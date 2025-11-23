@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36408.4 d17.14
+VisualStudioVersion = 17.14.36408.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GridRide", "GridRide\GridRide.csproj", "{88AC5CFC-87C7-45A6-A4F7-57936C93A5FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Benchmark", "Benchmark\Benchmark.csproj", "{7A9DC595-AD95-4C73-B546-1B19391B3B18}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{88AC5CFC-87C7-45A6-A4F7-57936C93A5FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{88AC5CFC-87C7-45A6-A4F7-57936C93A5FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{88AC5CFC-87C7-45A6-A4F7-57936C93A5FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A9DC595-AD95-4C73-B546-1B19391B3B18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A9DC595-AD95-4C73-B546-1B19391B3B18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A9DC595-AD95-4C73-B546-1B19391B3B18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A9DC595-AD95-4C73-B546-1B19391B3B18}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

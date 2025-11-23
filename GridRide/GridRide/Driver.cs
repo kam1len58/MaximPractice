@@ -3,7 +3,6 @@ namespace GridRide;
 
 public class Driver
 {
-    private HashSet<int> _ids = [];
     public int ID { get; }
     public int X { get; }
     public int Y { get; }
@@ -12,9 +11,6 @@ public class Driver
     {
         if (id <= 0)
             throw new ArgumentException("The id must be greater than zero");
-
-        if (_ids.Contains(id))
-            throw new ArgumentException("This id is already occupied");
 
         if (x < 0 || y < 0)
             throw new ArgumentException("Coordinates cannot be negative");
