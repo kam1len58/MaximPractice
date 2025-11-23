@@ -1,0 +1,9 @@
+﻿
+
+namespace Benchmark;
+
+class Program
+{
+
+}
+
