@@ -34,7 +34,6 @@ public class Grid
                 _positions.Add((driver.X, driver.Y));
                 _ids.Add(driver.ID);
             }
-
             else
                 throw new ArgumentOutOfRangeException("The driver can't leave the grid.");
         }
@@ -72,7 +71,6 @@ public class Grid
                 positions.Add((x, y));
             }
         }
-
 
         for (int i = positions.Count - 1; i >= 0; i--)
         {
