@@ -13,28 +13,28 @@ public class MyDriversSearch
 
     [Benchmark]
     public void FindNearestDriverInSmallCard() => _driversSmallCard.FindNearestDriver(_driversSmallCard.Drivers.ToList(), 0, _driversSmallCard.Drivers.Count - 1);
-    
+
     [Benchmark]
     public void FindClosestDriverInSmallCard() => _driversSmallCard.FindClosestDriver();
-    
+
     [Benchmark]
-    public void FindImmediateDriverInSmallCard()=>_driversSmallCard.FindImmediateDriver();
-    
+    public void FindImmediateDriverInSmallCard() => _driversSmallCard.FindImmediateDriver();
+
     [Benchmark]
     public void FindNearestDriverInMiddleCard() => _driversMiddleCard.FindNearestDriver(_driversMiddleCard.Drivers.ToList(), 0, _driversMiddleCard.Drivers.Count - 1);
-    
+
     [Benchmark]
     public void FindClosestDriverInMiddleCard() => _driversMiddleCard.FindClosestDriver();
-    
+
     [Benchmark]
     public void FindImmediateDriverInMiddleCard() => _driversMiddleCard.FindImmediateDriver();
-    
+
     [Benchmark]
     public void FindNearestDriverInLargeCard() => _driversLargeCard.FindNearestDriver(_driversLargeCard.Drivers.ToList(), 0, _driversLargeCard.Drivers.Count - 1);
-    
+
     [Benchmark]
     public void FindClosestDriverInLargeCard() => _driversLargeCard.FindClosestDriver();
-    
+
     [Benchmark]
     public void FindImmediateDriverInLargeCard() => _driversLargeCard.FindImmediateDriver();
 }

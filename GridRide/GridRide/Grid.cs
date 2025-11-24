@@ -1,5 +1,4 @@
 ﻿
-
 namespace GridRide;
 
 public class Grid
@@ -62,7 +61,7 @@ public class Grid
             throw new ArgumentException("The number of drivers cannot be negative and is larger than the map area");
 
         var random = new Random();
-        var positions = new List<(int,int)>();
+        var positions = new List<(int, int)>();
 
         for (int x = 0; x < width; x++)
         {

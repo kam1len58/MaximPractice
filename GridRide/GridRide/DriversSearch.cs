@@ -14,7 +14,7 @@ public class DriversSearch
     public Dictionary<int, Driver> FindNearestDriver(List<KeyValuePair<int, Driver>> drivers, int minIndex, int maxIndex)
     {
         if (minIndex >= maxIndex)
-            return Drivers;
+            return drivers.Take(5).ToDictionary(); ;
         int pivot = Patrition(drivers, minIndex, maxIndex);
         FindNearestDriver(drivers, minIndex, pivot - 1);
         FindNearestDriver(drivers, pivot + 1, maxIndex);
@@ -29,12 +29,12 @@ public class DriversSearch
             if (drivers[i].Value.X < drivers[maxIndex].Value.X)
             {
                 pivot++;
-                Swap(drivers,i, pivot);
+                Swap(drivers, i, pivot);
             }
             else if (drivers[i].Value.X == drivers[maxIndex].Value.X && drivers[i].Value.Y < drivers[maxIndex].Value.Y)
             {
                 pivot++;
-                Swap(drivers,i, pivot);
+                Swap(drivers, i, pivot);
             }
         }
         pivot++;
@@ -42,7 +42,7 @@ public class DriversSearch
         return pivot;
     }
 
-    private void Swap(List<KeyValuePair<int,Driver>> drivers, int x, int y)
+    private void Swap(List<KeyValuePair<int, Driver>> drivers, int x, int y)
     {
         var temp = drivers[x];
         drivers[x] = drivers[y];
@@ -65,9 +65,8 @@ public class DriversSearch
                 {
                     minItem = j;
                 }
-
-                (drivers[i], drivers[minItem]) = (drivers[minItem], drivers[i]);
             }
+            (drivers[i], drivers[minItem]) = (drivers[minItem], drivers[i]);
         }
 
         return drivers.Take(5).ToDictionary();
@@ -86,7 +85,7 @@ public class DriversSearch
                 {
                     (drivers[i], drivers[i + 1]) = (drivers[i + 1], drivers[i]);
                 }
-                else if (drivers[i].Value.X == drivers[i + 1].Value.X && drivers[i].Value.Y > drivers[i+1].Value.Y)
+                else if (drivers[i].Value.X == drivers[i + 1].Value.X && drivers[i].Value.Y > drivers[i + 1].Value.Y)
                 {
                     (drivers[i], drivers[i + 1]) = (drivers[i + 1], drivers[i]);
                 }
@@ -97,11 +96,11 @@ public class DriversSearch
             {
                 if (drivers[j - 1].Value.X > drivers[j].Value.X)
                 {
-                     (drivers[j - 1], drivers[j]) = (drivers[j], drivers[j - 1]);
+                    (drivers[j - 1], drivers[j]) = (drivers[j], drivers[j - 1]);
                 }
                 else if (drivers[j].Value.X == drivers[j - 1].Value.X && drivers[j - 1].Value.Y > drivers[j].Value.Y)
                 {
-                     (drivers[j - 1], drivers[j]) = (drivers[j], drivers[j - 1]);
+                    (drivers[j - 1], drivers[j]) = (drivers[j], drivers[j - 1]);
                 }
             }
             left++;
